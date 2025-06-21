@@ -14,7 +14,7 @@
 
 ## ⚙️ Технологии
 
-Java 17+
+- Java 17+
 - Spring Boot
 - JdbcTemplate
 - JUnit + Mockito
